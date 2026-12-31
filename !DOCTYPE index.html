@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>나만의 클릭커 앱</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 100px; background-color: #f4f4f9; }
+        button { padding: 15px 30px; font-size: 20px; cursor: pointer; background: #4F46E5; color: white; border: none; border-radius: 8px; }
+        h1 { font-size: 48px; color: #333; }
+    </style>
+</head>
+<body>
+    <h1>0</h1>
+    <button onclick="countUp()">클릭하세요!</button>
+    <script>
+        let count = 0;
+        function countUp() {
+            count++;
+            document.querySelector('h1').innerText = count;
+        }
+    </script>
+</body>
+</html>
